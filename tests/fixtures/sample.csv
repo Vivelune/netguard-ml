@@ -1,0 +1,4 @@
+
+ Destination Port, Flow Duration, Flow Bytes/s, Label
+80,1000,10.5,BENIGN
+443,2000,20.1,DDoS
