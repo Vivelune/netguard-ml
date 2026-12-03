@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- NetGuard-ML project specific ---
+# Datasets are large and have their own license terms: never commit them
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained model artifacts (large binary files)
+models/*.joblib
+models/*.pt
+models/*.pkl
+
+# Experiment tracking output
+mlruns/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
