@@ -14,7 +14,7 @@ a PyTorch model compared against gradient boosting, and a FastAPI inference serv
 ## Roadmap
 
 - [x] Phase 0: Project setup
-- [ ] Phase 1: Data acquisition and loading
+- [x] Phase 1: Data acquisition and loading
 - [ ] Phase 2: Exploratory data analysis
 - [ ] Phase 3: Preprocessing pipeline
 - [ ] Phase 4: Baseline models and experiment tracking
